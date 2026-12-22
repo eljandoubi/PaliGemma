@@ -15,7 +15,7 @@ dependencies = [
     "pillow==13.0.0",
     "numpy==1.26.4",
     "sentencepiece==0.2.3",
-    "transformers==5.23.0",
+    "transformers==5.25.1",
     "python-dotenv==1.2.4",
 ]
 
